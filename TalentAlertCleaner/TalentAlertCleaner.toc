@@ -1,6 +1,6 @@
-## Interface: 120100, 120007, 120005, 120105
+## Interface: 120100, 120007, 120005, 120105, 120107
 ## Title: |cffd6266cTalentAlertCleaner|r
-## Version: 1.8
+## Version: 1.9
 ## Notes: Hides the "You have unspent Talent points" alert/pulse.
 ## Author: BloodDragon2580
 ## IconTexture: Interface\AddOns\TalentAlertCleaner\Media\Texture\logo
